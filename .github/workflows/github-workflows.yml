@@ -30,6 +30,6 @@ jobs:
     # enq: pinned template reference (<repo>/<path>@<sha>) cannot be broken
     # yamllint disable rule:line-length
     # enq: temporary, opentemplate main commits are untagged (no release yet)
-    uses: "open-nudge/opentemplate/.github/workflows/_github-workflows.yml@a883a2557fb144a77b8e11c9a5d3e278807960d3" # zizmor: ignore[stale-action-refs]
+    uses: "open-nudge/opentemplate/.github/workflows/_github-workflows.yml@a842496ccb08e06a1ddb47401976c10e3326380e" # zizmor: ignore[stale-action-refs]
     # yamllint enable rule:line-length
 ...
